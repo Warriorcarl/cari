@@ -1,0 +1,6 @@
+{
+  "name": "Marketplace Tracker",
+  "description": "Alat Riset Pasar (Marketplace Price & Best Seller Tracker) dengan visualisasi simulasi scraping dan Blueprint & Kode program Python lengkap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
